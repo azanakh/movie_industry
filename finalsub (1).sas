@@ -44,7 +44,7 @@ data metkey;
 		year_range="Year";	
 	format revenue DOLLAR15. budget DOLLAR10.;
 	year= year(release_date);
-	where release_date is not missing;	
+	where also release_date is not missing;	
 run;
 
 title "Average review scores";
